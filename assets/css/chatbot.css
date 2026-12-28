@@ -1,1 +1,11 @@
-/* Chat box styles (v4) */
+/* Chat box styles (v5) */
+.sqac-chat { max-width: 420px; border: 1px solid #ccc; border-radius: 12px; padding: 12px; }
+.sqac-title { font-weight: 700; margin-bottom: 8px; }
+.sqac-log { max-height: 300px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px; }
+.sqac-msg { padding: 8px 12px; border-radius: 10px; color: #222; white-space: pre-line; max-width: 85%; }
+.sqac-user { background: #dcf8c6; align-self: flex-end; }
+.sqac-bot { background: #e7f3ff; align-self: flex-start; }
+.sqac-bot label { display: block; }
+.sqac-questions { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.sqac-form { display: flex; gap: 6px; }
+.sqac-form input { flex: 1; min-width: 0; }
