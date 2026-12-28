@@ -27,6 +27,7 @@ require_once SQAC_PATH . 'includes/class-ajax.php';
 /* 1. Activation hook: runs ONCE, when you click "Activate". */
 function sqac_activate() {
 	add_option( 'sqac_installed_on', current_time( 'mysql' ) );
+	sqac_create_tables();
 }
 register_activation_hook( __FILE__, 'sqac_activate' );
 
